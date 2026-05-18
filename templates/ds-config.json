@@ -1,0 +1,61 @@
+{
+  "client": "{{CLIENT_NAME}}",
+  "createdAt": "{{DATE}}",
+  "lastUpdated": "{{DATE}}",
+
+  "systems": {
+    "core": {
+      "figmaKey": null,
+      "analysed": false,
+      "lastAnalysed": null,
+      "componentCount": 0,
+      "notes": ""
+    },
+    "football": {
+      "figmaKey": null,
+      "analysed": false,
+      "lastAnalysed": null,
+      "componentCount": 0,
+      "notes": ""
+    },
+    "video": {
+      "figmaKey": null,
+      "analysed": false,
+      "lastAnalysed": null,
+      "componentCount": 0,
+      "notes": ""
+    },
+    "hospitality": {
+      "figmaKey": null,
+      "analysed": false,
+      "lastAnalysed": null,
+      "componentCount": 0,
+      "notes": ""
+    }
+  },
+
+  "buildTarget": {
+    "figmaKey": null,
+    "pageId": null,
+    "pageName": null
+  },
+
+  "componentIds": {
+    "_note": "Populated by ds-init after analysis. Key component IDs used for page building.",
+    "nav": {
+      "XL": null,
+      "S": null
+    },
+    "footer": {
+      "XL": null,
+      "S": null
+    }
+  },
+
+  "brandFonts": {
+    "_note": "Map client brand fonts to Inter weights for copy writing. Swap back via Edit > Find and Replace Font.",
+    "display": { "family": null, "interWeight": "Bold" },
+    "semibold": { "family": null, "interWeight": "Semi Bold" },
+    "regular":  { "family": null, "interWeight": "Regular" }
+  }
+}
